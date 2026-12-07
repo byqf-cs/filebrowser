@@ -1,3 +1,6 @@
+# 来源：https://mp.weixin.qq.com/s?src=11&timestamp=1796642053&ver=7134&signature=toX4bAvbPg2qPAgDSJONItgfma5cvBsat588VowFXyhQnVUtv993yeidrS2IVPx4xW-Gf7WrNRE*eKMvUltbEU2h0ssA1fU13CJeaYfTFo1sEzFqGN9*boq*TJFrHDsV&new=1&poc_token=HBiVFmujyRfBc9SWcfx2l3oivSVu0YGLQLXpt90l
+
+
 > [!WARNING]
 > 
 > **File Browser is archived on 2026-09-01**. The last planned release has already shipped. There will be no further releases, bug fixes, or security fixes.   
